@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080a08" />
+    <meta name="description" content="Run mobile-friendly trivia nights at your bar with Pubstool Trivia. Build custom quizzes, host live online, and let guests play on their phones." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Pubstool Trivia for bars" />
+    <meta property="og:description" content="Host a mobile-friendly trivia night at your bar. Guests join online from their phones." />
+    <link rel="icon" type="image/png" href="assets/pubstool-mark.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="app.css" />
+    <script src="config.js" defer></script>
+    <script src="app.js" defer></script>
+    <title>Pubstool Trivia | Mobile trivia for bars</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="global-header" id="top">
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="Pubstool Trivia home">
+          <img class="brand-symbol" src="assets/pubstool-mark.png" alt="" />
+          <span>pubstool <span class="brand-dot">trivia</span></span>
+        </a>
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a href="#platform">How it works</a><a href="#venues">For bars</a><a href="#question-library">Question bank</a><a href="#pricing">Payment handling</a>
+        </nav>
+        <div class="header-actions">
+          <button class="header-cta" type="button" data-auth-open>Bar owner sign in</button>
+          <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+        <a href="#platform">How it works</a><a href="#venues">For bars</a><a href="#question-library">Question bank</a><a href="#pricing">Payment handling</a>
+        <button type="button" data-auth-open>Bar owner sign in</button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero cp-hero cp-b2b-hero" aria-labelledby="hero-title">
+        <div class="hero-grain" aria-hidden="true"></div><div class="hero-ambient" aria-hidden="true"></div>
+        <div class="hero-content container">
+          <p class="eyebrow hero-eyebrow"><span class="status-dot" aria-hidden="true"></span> MOBILE TRIVIA FOR BARS <span class="eyebrow-divider"></span> HOST ONLINE</p>
+          <h1 id="hero-title">Your bar’s trivia night.<br /><span class="lime-text">On every phone.</span></h1>
+          <p class="hero-subtitle">Build a custom quiz, host live from your bar, and let guests join the game on their phones. No app download required.</p>
+          <div class="hero-ctas"><button type="button" class="button button-lime" data-sample-demo-open>Try a sample round <span aria-hidden="true">▶</span></button><a href="#venue-walkthrough" class="text-link text-link-on-dark">Talk through your bar’s setup <span aria-hidden="true">↗</span></a></div>
+
+          <div class="hero-demo cp-hero-preview cp-b2b-preview" aria-label="Preview of a Pubstool Trivia hosted trivia session">
+            <div class="demo-glow" aria-hidden="true"></div>
+            <div class="dashboard-window">
+              <div class="dashboard-topline"><div class="dashboard-window-controls" aria-hidden="true"><i></i><i></i><i></i></div><span class="dashboard-url">PUBSTOOL TRIVIA / HOST VIEW</span><div class="dashboard-topline-right" aria-hidden="true"><span></span><span></span></div></div>
+              <div class="cp-b2b-session-preview">
+                <aside class="cp-host-sidebar"><span class="cp-host-mark">B</span><small>YOUR BAR</small><strong>Game night</strong><span class="cp-host-side-active">▦ &nbsp; Live session</span><span>◷ &nbsp; Quiz sets</span><span>◎ &nbsp; Results</span><span class="cp-host-profile">BAR WORKSPACE</span></aside>
+                <div class="cp-host-main">
+                  <div class="cp-host-topline"><span>BAR TRIVIA · ALL CATEGORIES</span><span class="cp-live-pill"><i></i> READY TO HOST</span></div>
+                  <div class="cp-host-content"><span class="cp-question-tag">CUSTOM QUIZ · FRIDAY NIGHT</span><h2>Your bar.<br />Your questions.</h2><p>Host a live trivia night while guests play from their phones.</p>
+                    <div class="cp-host-code"><small>GUEST JOIN CODE</small><strong>7KQ2LM</strong><span>Share with your guests</span></div>
+                    <div class="cp-mobile-note"><span aria-hidden="true">▯</span><div><strong>Made for guest phones</strong><small>Open the game in a browser. No app download.</small></div></div>
+                  </div>
+                  <div class="cp-host-footer"><span>HOST CONTROLS</span><span>LIVE LEADERBOARD</span><span>PUBSTOOL TRIVIA</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="hero-footnote">Guests join for free. Your bar handles any purchases or event payments directly.</p>
+        </div>
+      </section>
+
+      <div class="subnav"><div class="container subnav-inner"><span class="subnav-name">PUBSTOOL TRIVIA <span>— Trivia for bars</span></span><div class="subnav-links"><a href="#platform">How it works</a><a href="#venues">Bar page pilot</a><a href="#question-library">Question bank</a><a href="#pricing">Payment handling</a></div><a class="subnav-action" href="#pricing">Host a bar game <span aria-hidden="true">↗</span></a></div></div>
+
+      <div class="cp-value-strip" aria-label="Pubstool Trivia at a glance"><span>No guest app download</span><i aria-hidden="true"></i><span>Host-led rounds</span><i aria-hidden="true"></i><span>Your bar handles payments</span></div>
+
+      <section class="section-pad cp-business-overview" id="platform" aria-labelledby="platform-title">
+        <div class="container cp-section-heading reveal"><p class="eyebrow eyebrow-dark">MADE FOR BAR OWNERS</p><h2 id="platform-title">A better trivia night,<br /><span class="muted-text">run by your bar.</span></h2><p>Set up the game online. Guests join from their phones while your host runs the room.</p></div>
+        <div class="container cp-mode-grid cp-business-use-cases reveal">
+          <article class="cp-mode-card"><div class="cp-mode-icon cp-icon-green">◷</div><p class="cp-mode-kicker">YOUR WEEKLY TRIVIA NIGHT</p><h3>Bring guests<br />back weekly.</h3><p>Host a recurring trivia night, share a join code, and keep the room engaged through the final round.</p><ul class="cp-use-case-list"><li>Host-led live sessions</li><li>Optional food or drink special in the bar page pilot</li></ul></article>
+          <article class="cp-mode-card cp-mode-dark"><div class="cp-mode-icon">▦</div><p class="cp-mode-kicker">GUESTS’ PHONES</p><h3>Every table<br />can play.</h3><p>Guests open the game in their mobile browser and answer from their own phones.</p><ul class="cp-use-case-list"><li>No app download required</li><li>Live leaderboard on screen</li></ul></article>
+          <article class="cp-mode-card cp-mode-lime"><div class="cp-mode-icon">◎</div><p class="cp-mode-kicker">YOUR BAR’S BRAND</p><h3>Make it feel<br />like your place.</h3><p>Build your custom quiz now, with branded bar pages and specials planned as a pilot.</p><ul class="cp-use-case-list"><li>Custom questions and rounds</li><li>Bar logo and colors in pilot</li></ul></article>
+        </div>
+      </section>
+
+      <section class="cp-venue-section" id="venues" aria-labelledby="venues-title">
+        <div class="container cp-venue-layout">
+          <div class="cp-venue-copy reveal">
+            <p class="eyebrow eyebrow-dark">BAR PAGE PILOT</p>
+            <h2 id="venues-title">Let guests play<br /><span class="muted-text">in your bar’s style.</span></h2>
+            <p>We’re shaping a bar page that can carry your logo, colors, trivia schedule, and a featured food or drink special.</p>
+            <ul class="cp-check-list"><li><span>✓</span> Your bar logo and details</li><li><span>✓</span> A branded game landing page</li><li><span>✓</span> Optional drink, zero-proof, or food feature</li></ul>
+            <a class="button button-lime cp-venue-cta" href="mailto:support@chestplayer.us?subject=Pubstool%20Trivia%20Bar%20Page%20Pilot">Join the bar page pilot <span aria-hidden="true">↗</span></a>
+            <p class="cp-venue-note">Branded pages and specials are pilot concepts. Guests buy food and drinks directly from your bar using the payment methods you already accept.</p>
+          </div>
+
+          <aside class="cp-venue-preview cp-branding-preview reveal" aria-label="Concept preview of a branded bar trivia page">
+            <div class="cp-venue-preview-head"><span>BAR GAME PAGE</span><span class="cp-concept-badge">PILOT CONCEPT</span></div>
+            <div class="cp-brand-card">
+              <div class="cp-brand-card-top"><span class="cp-brand-logo">B</span><span>THURSDAY · 7:00 PM</span></div>
+              <p class="cp-brand-card-kicker">TRIVIA NIGHT AT</p><h3>Your Bar<br />&amp; Kitchen</h3>
+              <p>All-category trivia, your regulars, and a host-led game night.</p>
+              <div class="cp-brand-special"><small>BETWEEN-ROUND SPECIAL</small><strong>Picked by your bar</strong><span>Drink · zero-proof · food</span></div>
+              <span class="cp-brand-page-cta">Play on your phone <b aria-hidden="true">↗</b></span>
+            </div>
+            <div class="cp-venue-preview-foot"><span>PLAY IS FREE FOR GUESTS</span><span>OFFERS ARE OPTIONAL</span></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section-pad cp-how-section" id="how-it-works" aria-labelledby="organizations-title">
+        <div class="container cp-section-heading reveal"><p class="eyebrow eyebrow-dark">FROM SIGNUP TO GAME NIGHT</p><h2 id="organizations-title">Three steps to<br /><span class="muted-text">your next trivia night.</span></h2></div>
+        <div class="container cp-step-grid reveal">
+          <article class="cp-step-card"><span>01</span><h3>Register your bar.</h3><p>Create your account with an email address and password.</p></article>
+          <article class="cp-step-card"><span>02</span><h3>Build your quiz.</h3><p>Choose from the question bank, add your own questions, and prepare the round.</p></article>
+          <article class="cp-step-card"><span>03</span><h3>Host from your bar.</h3><p>Open the live game. Guests join on their phones with the code you share.</p></article>
+        </div>
+      </section>
+
+      <section class="highlights-section cp-categories-section" id="question-library" aria-labelledby="categories-title">
+        <div class="container highlights-heading reveal"><p class="eyebrow eyebrow-dark">THE SHARED QUESTION BANK</p><h2 id="categories-title">Build a round<br /><span class="muted-text">for your crowd.</span></h2><p>Start with the shared category bank, mix in your own questions, and shape a game your regulars will come back for.</p></div>
+        <div class="container cp-category-grid reveal" id="category-grid" aria-live="polite"></div>
+        <p class="container cp-category-footnote">Start with the shared bank, then add original questions for your audience.</p>
+      </section>
+
+      <section class="section-pad cp-business-section cp-pricing-section" id="pricing" aria-labelledby="pricing-title">
+        <div class="container cp-pricing-layout reveal"><div class="cp-business-copy"><p class="eyebrow eyebrow-dark">PAYMENT STAYS WITH YOUR BAR</p><h2 id="pricing-title">Your guests.<br /><span class="muted-text">Your payment flow.</span></h2><p>Pubstool Trivia runs the trivia session. Your bar sets and collects any cover, food, drink, or event payments using its own systems.</p><ul class="cp-check-list"><li><span>✓</span> No checkout or card details in Pubstool Trivia</li><li><span>✓</span> Guests purchase directly from your bar</li><li><span>✓</span> Keep using your existing POS and payment providers</li></ul><button class="button button-lime" id="business-signup" type="button">Create a bar account <span>↗</span></button><p class="cp-business-note">Pubstool Trivia does not process guest purchases or venue payments.</p></div>
+          <div class="cp-pricing-side"><div class="cp-pricing-highlight"><span class="cp-pricing-icon">▦</span><p>MADE FOR GAME NIGHT</p><h3>Your questions.<br />Your regulars.</h3><span>Set up from your bar workspace, then bring each table into the game with a join code. Handle tabs and purchases directly at your venue.</span></div><button class="button cp-pricing-secondary" id="bar-how-it-works-cta" type="button">See how hosting works <span>↓</span></button></div>
+        </div>
+
+        <div class="container cp-business-app" id="business-workspace" hidden>
+          <div class="cp-business-app-head"><div><p class="eyebrow eyebrow-dark">YOUR BAR WORKSPACE</p><h3 id="business-status-title">Set up your bar</h3><p id="business-status-copy">Your quiz sets will appear here.</p></div><p class="cp-payment-handled">Payments are handled by your bar.</p></div>
+          <div class="cp-workspace-controls"><form id="quiz-set-form"><label for="quiz-title">New quiz set</label><input id="quiz-title" name="title" maxlength="80" placeholder="Friday bar trivia" required /><button class="button button-lime" type="submit">Create set</button></form><form id="quiz-question-form" class="cp-add-question-form"><label for="question-set-select">Add a question</label><select id="question-set-select" name="quizSetId" required><option value="">Choose a quiz set</option></select><label for="question-prompt">Question</label><textarea id="question-prompt" name="prompt" maxlength="500" rows="3" placeholder="Write the question for your guests" required></textarea><label for="question-answer-mode">Answer style</label><select id="question-answer-mode" name="answerMode"><option value="typed">Typed answer</option><option value="multiple">Multiple choice</option></select><label for="question-answer">Correct answer</label><input id="question-answer" name="answer" maxlength="500" placeholder="Enter the correct answer" aria-describedby="question-answer-hint" required /><small class="cp-question-hint" id="question-answer-hint">Guests will type this answer on their phones.</small><div id="question-alias-wrap"><label for="question-aliases">Other accepted answers <span>(optional)</span></label><textarea id="question-aliases" name="acceptedAnswers" rows="2" placeholder="One alternate spelling or answer per line"></textarea></div><fieldset id="question-choice-builder" class="cp-choice-builder" hidden><legend>Wrong answer choices</legend><p>The correct answer above is included automatically. Add up to five alternatives.</p><div id="question-distractor-list" class="cp-choice-inputs"><div class="cp-choice-row"><label for="question-distractor-1">Alternative answer 1</label><input id="question-distractor-1" data-question-distractor maxlength="160" placeholder="Enter a wrong answer" /><button type="button" data-remove-choice aria-label="Remove alternative answer 1">Remove</button></div><div class="cp-choice-row"><label for="question-distractor-2">Alternative answer 2</label><input id="question-distractor-2" data-question-distractor maxlength="160" placeholder="Enter a wrong answer" /><button type="button" data-remove-choice aria-label="Remove alternative answer 2">Remove</button></div><div class="cp-choice-row"><label for="question-distractor-3">Alternative answer 3</label><input id="question-distractor-3" data-question-distractor maxlength="160" placeholder="Enter a wrong answer" /><button type="button" data-remove-choice aria-label="Remove alternative answer 3">Remove</button></div></div><button class="button cp-add-choice" id="add-question-choice" type="button">Add another option</button></fieldset><label for="question-seconds">Time to answer</label><select id="question-seconds" name="secondsPerAttempt"><option value="15">15 seconds</option><option value="10">10 seconds</option><option value="20">20 seconds</option><option value="30">30 seconds</option><option value="45">45 seconds</option><option value="60">60 seconds</option></select><button class="button button-lime" type="submit">Add question</button></form><div id="quiz-set-list" class="cp-quiz-set-list"><p>No quiz sets yet.</p></div><form id="business-session-form"><label for="business-quiz-select">Start a live session</label><select id="business-quiz-select" name="quizSetId" required><option value="">Choose a quiz set</option></select><button class="button button-light" type="submit">Create join code</button></form>
+            <form id="quiz-import-form" class="cp-question-import"><label for="question-import-set-select">Import a list of questions</label><select id="question-import-set-select" name="quizSetId" required><option value="">Choose a quiz set</option></select><label class="cp-file-label" for="question-import-file">Choose a CSV or JSON file</label><input id="question-import-file" name="questionFile" type="file" accept=".csv,.json,text/csv,application/json" aria-describedby="question-import-help" required /><small id="question-import-help">Use a list with question and answer fields. Choices are optional. CSV and JSON templates include examples. Up to 100 questions and 1 MB per file.</small><div class="cp-import-actions"><button class="button button-light" id="question-csv-template" type="button">Download CSV template</button><button class="button button-light" id="question-json-template" type="button">Download JSON template</button><button class="button button-lime" id="question-import-submit" type="submit" disabled>Import questions</button></div><p class="cp-import-status" id="question-import-status" aria-live="polite">Choose a file to check it before importing.</p><div class="cp-import-preview" id="question-import-preview" hidden></div></form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad cp-faq-section" id="faq" aria-labelledby="faq-title">
+        <div class="container cp-faq-layout"><div class="cp-faq-intro"><p class="eyebrow eyebrow-dark">STRAIGHT ANSWERS</p><h2 id="faq-title">Good to know<br /><span class="muted-text">before game night.</span></h2><p>See how setup, guest play, custom questions, and venue payments work before you decide.</p><button class="button button-lime" type="button" data-sample-demo-open>Try the guest experience <span aria-hidden="true">→</span></button></div>
+          <div class="cp-faq-list"><details><summary>Do guests need to install an app?</summary><p>No. Guests join from a mobile browser using the code shared by the host.</p></details><details><summary>Can we use our own questions?</summary><p>Yes. Add questions in the bar workspace or import a CSV or JSON list. You can mix custom questions with the shared question bank.</p></details><details><summary>Who handles food, drinks, cover, and prizes?</summary><p>Your venue sets its own rules and collects payments through its existing POS or payment provider. Pubstool Trivia does not process venue or guest payments.</p></details><details><summary>Can I try a game before creating an account?</summary><p>Yes. The sample round opens here on the site and does not require a sign-in.</p></details><details><summary>How do we discuss setup and venue terms?</summary><p>Contact our team and we’ll walk through the host flow, quiz setup, and current venue arrangements with you.</p></details></div>
+        </div>
+      </section>
+
+      <section class="cp-walkthrough-section" id="venue-walkthrough" aria-labelledby="walkthrough-title">
+        <div class="container cp-walkthrough-inner"><div><p class="eyebrow eyebrow-dark">FOR BAR OWNERS</p><h2 id="walkthrough-title">See how it fits<br /><span class="muted-text">your game night.</span></h2><p>We can walk through a host-led round, custom question setup, and how guests join from their phones.</p></div><div class="cp-walkthrough-actions"><a class="button button-lime" href="mailto:support@chestplayer.us?subject=Pubstool%20Trivia%20venue%20walkthrough&body=Hi%2C%20I%E2%80%99d%20like%20to%20see%20how%20Pubstool%20Trivia%20could%20work%20for%20my%20venue.%0A%0AVenue%20name%3A%0ACity%3A%0ATrivia%20night%20(day%2Ftime)%3A">Request a venue walkthrough <span aria-hidden="true">↗</span></a><button class="button cp-pricing-secondary" type="button" data-sample-demo-open>Play the sample round</button><small>Prefer a call? Email us with your venue name and best callback number.</small></div></div>
+      </section>
+
+      <section class="cp-guest-section" id="join-session" aria-labelledby="guest-title">
+        <div class="container cp-guest-inner"><div><p class="eyebrow eyebrow-dark">GUEST ACCESS</p><h2 id="guest-title">At the bar tonight?</h2><p>Enter the six-character code from your host and play in your phone’s browser.</p></div><form id="guest-join-form" class="cp-guest-form"><label class="sr-only" for="guest-join-code">Six-character room code</label><input id="guest-join-code" name="joinCode" type="text" inputmode="text" autocomplete="off" minlength="6" maxlength="6" pattern="[A-Za-z0-9]{6}" placeholder="ROOM CODE" aria-describedby="guest-join-note" required /><button class="button button-lime" type="submit">Join trivia <span aria-hidden="true">→</span></button><small id="guest-join-note">Playing is free for guests. You may be asked to sign in.</small></form></div>
+      </section>
+    </main>
+
+    <footer class="footer"><div class="container footer-main"><div><a class="footer-brand" href="#top">pubstool<span> trivia</span></a><p>Mobile-friendly trivia nights for bars.</p></div><div class="footer-nav"><div><h3>For bars</h3><a href="#venues">Bar page pilot</a><a href="#how-it-works">How it works</a><a href="#pricing">Payment handling</a></div><div><h3>Help</h3><a href="#join-session">Join tonight’s trivia</a><a href="mailto:support@chestplayer.us">Contact support</a></div></div></div><div class="container footer-bottom"><span>© <span id="current-year"></span> Pubstool Trivia. Hosted at your bar.</span><span>Questions? <a href="mailto:support@chestplayer.us">Contact support</a></span></div></footer>
+
+    <dialog class="search-dialog cp-dialog" id="auth-modal" aria-labelledby="auth-title"><div class="search-modal"><div class="search-header"><div><p class="eyebrow eyebrow-dark" id="auth-mode-label">BAR ACCOUNT</p><h2 id="auth-title">Sign in to host.</h2></div><button class="icon-button search-close" type="button" data-close-dialog aria-label="Close">×</button></div><div class="cp-auth-tabs" id="auth-tabs" role="tablist" aria-label="Account action"><button type="button" class="is-active" data-auth-mode="signin" role="tab" aria-selected="true">Bar owner sign in</button><button type="button" data-auth-mode="signup" role="tab" aria-selected="false">Create bar account</button></div><form id="auth-form" class="cp-form"><label for="auth-email">Email address</label><input id="auth-email" type="email" name="email" autocomplete="email" required /><label for="auth-password">Password</label><input id="auth-password" type="password" name="password" autocomplete="current-password" minlength="10" required /><div class="cp-signup-fields" id="signup-fields" hidden><div id="account-type-wrap" hidden><label for="account-type">Account type</label><select id="account-type" name="accountType"><option value="business">Bar / venue</option><option id="guest-player-option" value="individual" hidden>Guest player joining a hosted session</option></select></div><div id="business-name-wrap" hidden><label for="business-name">Bar or venue name</label><input id="business-name" name="businessName" maxlength="120" /></div></div><p class="cp-form-note" id="auth-note">Use your bar account to manage quizzes and host trivia nights.</p><button class="button button-lime cp-submit" type="submit" id="auth-submit">Sign in <span>→</span></button></form><div class="cp-account-panel" id="account-panel" hidden><p class="cp-form-note" id="account-summary"></p><button class="button button-lime cp-submit" id="auth-signout" type="button">Sign out</button></div></div></dialog>
+
+    <dialog class="search-dialog cp-dialog cp-sample-dialog" id="sample-demo-modal" aria-labelledby="sample-demo-title"><div class="search-modal"><div class="search-header"><div><p class="eyebrow eyebrow-dark">GUEST VIEW · SAMPLE ROUND</p><h2 id="sample-demo-title">Play a quick round.</h2></div><button class="icon-button search-close" type="button" data-close-dialog aria-label="Close sample round">×</button></div><div class="cp-demo-progress"><span id="sample-demo-progress">QUESTION 1 OF 3</span><span id="sample-demo-score">SCORE 0</span></div><h3 class="cp-demo-question" id="sample-demo-question"></h3><div class="cp-demo-options" id="sample-demo-options"></div><p class="cp-demo-feedback" id="sample-demo-feedback" aria-live="polite">Choose an answer to see the guest experience.</p><div class="cp-demo-footer"><button class="button button-lime" id="sample-demo-next" type="button" disabled>Next question <span aria-hidden="true">→</span></button><button class="button cp-pricing-secondary" id="sample-demo-reset" type="button" hidden>Play again</button></div><p class="cp-demo-note">Sample questions only. A live game uses the quiz chosen by your bar.</p></div></dialog>
+
+    <dialog class="search-dialog cp-dialog cp-game-dialog" id="game-modal" aria-labelledby="game-title"><div class="search-modal"><div class="search-header"><div><p class="eyebrow eyebrow-dark" id="game-kicker">HOSTED SESSION</p><h2 id="game-title">Your game is ready.</h2></div><button class="icon-button search-close" type="button" data-close-dialog aria-label="Close game">×</button></div><div class="cp-game-meta"><span id="game-category">ALL CATEGORIES</span><span id="game-question-index">QUESTION 1 / 20</span><span id="game-clock">—</span></div><div id="game-content"><p class="cp-form-note">Your session is ready.</p></div><div id="game-scoreboard" class="cp-scoreboard"></div></div></dialog>
+    <div class="cp-toast" id="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>
